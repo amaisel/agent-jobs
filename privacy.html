@@ -6,9 +6,8 @@
 <p>Last updated 10 November 2026.</p>
 <p>Agent jobs is a private, personal application. It is used only by its developer, with the developer's own Google account.</p>
 <h2>What it accesses</h2>
-<p>The app asks for one Google permission, <code>drive.file</code>. With it, the app can see and change only the files and
-folders that the app itself creates in the signed-in user's Google Drive. It cannot read any other file in Drive,
-and it requests no access to Gmail, Calendar, Contacts or any other Google service.</p>
+<p>The app asks for one Google permission, <a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth#drive-scopes"><code>drive.file</code></a>. With it, the app can see and change only specific Drive files and folders it creates or that the signed-in user explicitly opens with or shares with the app.
+The scope does not grant access to the rest of Drive. The app requests no access to Gmail, Calendar or Contacts.</p>
 <h2>What it stores</h2>
 <p>The only Google data stored is an OAuth refresh token, kept in a file readable only by the developer's own server account.
 The documents the app creates stay in Google Drive.</p>
